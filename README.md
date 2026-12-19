@@ -1,4 +1,4 @@
-# TPC — M11 可复现版本
+# TPC — M11 
 
 IJCAI 2026 Travel Planning Competition（中国旅行规划）参赛
 
