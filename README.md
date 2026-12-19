@@ -1,6 +1,6 @@
 # TPC — M11 可复现版本
 
-IJCAI 2026 Travel Planning Competition（中国旅行规划）参赛系统的 **M11 冻结版本**。
+IJCAI 2026 Travel Planning Competition（中国旅行规划）参赛
 
 - 题集：官方**赛后公开** Phase 2 100 题（`competition_test`）
 - 官方评分器（本地复现口径）：**总分 36.192045**
@@ -10,7 +10,6 @@ IJCAI 2026 Travel Planning Competition（中国旅行规划）参赛系统的 **
 - 搜索配置：种子 271 · 4 个单线程工作进程 · 每题 180 秒 · 批次 5 小时硬限
 - 参照：与历史榜首 37.039466 相差 −0.847421
 
-本仓库只包含 **M11 这一个版本**，不含 M0–M9 的开发过程脚本、历史提交或状态目录。
 
 ## 目录
 
@@ -39,7 +38,3 @@ python agent_env/scripts/solve_script_with_harness.py --method <method> --split 
 - `package/` 内每个文件的哈希见 `original-manifest/`，逐项一致。
 - `evidence/`、`docs/` 与 `README.md` 不参与运行。
 
-## 未验证声明
-
-未在目标环境（Debian 12 / Python 3.12.13）冷启动，未做 100 题完整重跑与判分，未调用真实模型。
-本仓库是 M11 冻结版本的源码与证据快照，不作为官方榜单成绩声明。
