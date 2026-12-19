@@ -1,0 +1,1 @@
+{"decision":"M11-REPRODUCTION-VALID","gates":{"all_delivered":true,"budget":true,"full_cohort":true,"no_unknown_billing":true,"official_agreement":true,"one_ticket":true,"output_integrity":true},"summary":{"path":"state/reports/e17-m11/summary.json","sha256":"ec2990a9d4659a5c2a0f4a5f8c0983d80107aaa7cd520c51e1b5f3502c4e0ac2"}}

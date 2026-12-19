@@ -1,0 +1,2 @@
+# Preserve exact bytes: package/ is SHA-256 pinned in original-manifest/.
+* -text

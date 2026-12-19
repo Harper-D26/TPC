@@ -1,0 +1,1 @@
+{"gates":{"budget":true,"delivery":true,"environment":true,"integrity":true,"live_cloud":true,"schema":true},"passed":true,"score":{"path":"state/reports/e17-m11/score-smoke10.json","sha256":"784a654bd61154cbdfa796c22e2ef8eb32f0c003766714610bb7e934dfecf2e2"}}

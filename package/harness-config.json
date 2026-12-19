@@ -1,0 +1,1 @@
+{"base_url":"http://127.0.0.1:30000/v1","base_wave_seconds":12,"batch_seconds":18000,"final_seconds":1.5,"model":"Qwen3.6-27B","policy":"fixed","request_timeout":3,"search_seconds":180,"seed":271,"startup_allowance":45,"translation":"local","workers":4}
